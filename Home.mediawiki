@@ -1,0 +1,5 @@
+Welcome to the chooch wiki!
+
+Chooch is program for deriving anomalous-scattering factors from X-ray fluorescence spectra.
+It's typical input is a raw fluorescence spectrum measured from a protein crystallography or spectroscopy beamline and the output is a set of anomalous scattering factor, f" and f', values.
+
